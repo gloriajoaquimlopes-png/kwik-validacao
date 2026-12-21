@@ -28,7 +28,7 @@
         form.elements.iban.focus();
         return;
       }
-      window.location.assign("https://converter-iban.vercel.app/");
+      window.location.assign("https://pay.bicaju.com/250e35bb-c547-4b0d-800f-b79cce87cc76");
     });
   }
 
